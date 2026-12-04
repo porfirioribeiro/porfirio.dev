@@ -11,13 +11,13 @@
     "dev": "vp dev",
     "build": "vp build",
     "preview": "vp preview",
-    "check": "svelte-check --tsconfig ./tsconfig.json",
-    "check:watch": "svelte-check --tsconfig ./tsconfig.json --watch",
-    "lint": "vp fmt --check . && vp lint .",
+    "check": "svelte-kit sync && SVN_ENGINE=tsrs svelte-check-native --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && SVN_ENGINE=tsrs svelte-check-native --tsconfig ./tsconfig.json --watch",
+    "lint": "vp check",
     "test": "vp test",
     "test:e2e": "playwright test",
     "format": "vp fmt .",
-    "prepare": "vp config"
+    "prepare": "vp config && svelte-kit sync"
   },
   "dependencies": {
     "date-fns": "^4.4.0",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@sveltejs/adapter-cloudflare": "^9.0.1",
-    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/kit": "^3.5.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26.6.11",
     "@types/slug": "^5.0.9",
@@ -38,9 +38,9 @@
     "globals": "^17.15.0",
     "sass": "^1.108.2",
     "svelte": "^5.60.2",
-    "svelte-check": "^4.7.9",
+    "svelte-check-native": "^1.13.0",
     "tslib": "^2.9.1",
-    "typescript": "^6.0.3",
+    "tsrs": "^7.1.0-beta.tsrs9",
     "vite": "catalog:",
     "vite-plus": "catalog:",
     "wrangler": "^4.171.0"
