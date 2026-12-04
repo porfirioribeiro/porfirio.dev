@@ -140,7 +140,7 @@ export function createGH({ fetch }: RequestEvent, token: string | undefined = GI
       });
 
       return comments.map<BlogPostComment>((c) => ({
-        id: c.id ?? 0,
+        id: Number(c.id ?? 0),
         author: mapUserToAuthor(c.user ?? null),
         created_at: c.created_at ?? '',
         ghUrl: c.html_url ?? '',
