@@ -17,7 +17,7 @@
     "test": "vp test",
     "test:e2e": "playwright test",
     "format": "vp fmt .",
-    "prepare": "vp config"
+    "prepare": "vp config && svelte-kit sync"
   },
   "dependencies": {
     "date-fns": "^4.4.0",
