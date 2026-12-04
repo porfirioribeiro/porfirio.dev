@@ -13,7 +13,7 @@
     "preview": "vp preview",
     "check": "svelte-kit sync && SVN_ENGINE=tsrs svelte-check-native --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && SVN_ENGINE=tsrs svelte-check-native --tsconfig ./tsconfig.json --watch",
-    "lint": "vp fmt --check . && vp lint .",
+    "lint": "vp check",
     "test": "vp test",
     "test:e2e": "playwright test",
     "format": "vp fmt .",
