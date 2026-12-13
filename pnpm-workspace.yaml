@@ -8,14 +8,20 @@ allowBuilds:
 # Disable the default 24h minimum release age check (pnpm v11 default).
 # Not needed for a personal project; would block freshly-published packages.
 minimumReleaseAge: 0
+
+# Prevent pnpm from auto-installing `typescript` as a hidden peer, so that
+# svelte-check picks up tsrs (TypeScript 7) as the only toolchain.
+autoInstallPeers: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
-  vite-plus: 1.9.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite-plus: 1.10.0
 overrides:
   vite@*: 'catalog:'
 peerDependencyRules:
   allowAny:
     - vite
+  ignoreMissing:
+    - typescript
   allowedVersions:
     vite: '*'
 minimumReleaseAgeExclude:
