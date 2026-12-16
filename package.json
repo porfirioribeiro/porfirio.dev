@@ -27,27 +27,28 @@
     "webmcp-types": "^0.2.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@sveltejs/adapter-cloudflare": "^9.0.1",
-    "@sveltejs/kit": "^3.5.0",
-    "@sveltejs/ts-content-mapper": "^0.2.0",
+    "@playwright/test": "^1.66.0",
+    "@sveltejs/adapter-cloudflare": "^10.0.1",
+    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/ts-content-mapper": "^0.2.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/slug": "^5.0.9",
+    "cf": "^1.1.0",
     "esbuild": "^0.28.2",
     "globals": "^17.15.0",
-    "sass": "^1.108.2",
-    "svelte": "^5.60.2",
-    "svelte-check": "^4.8.0",
+    "sass": "^1.109.0",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "tslib": "^2.9.1",
-    "tsrs": "7.1.0-rc.1",
+    "tsrs": "7.1.0-rc.5",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "^4.171.1"
+    "wrangler": "^4.175.0"
   },
   "engines": {
     "node": ">=24.21.0",
     "pnpm": ">=12"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
