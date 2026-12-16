@@ -1,9 +1,9 @@
 import { bindings, defineConfig, triggers } from 'cf/config';
 
-// Converted manually from wrangler.jsonc (kept for `wrangler deploy` /
-// Workers Builds until they support cloudflare.config.ts — keep the two in
-// sync when changing deployment settings).
-// cf migrate could not generate this yet: https://github.com/cloudflare/workers-sdk/issues/16114
+// Hand-converted from the old wrangler.jsonc when cf migrate could not yet
+// generate this for SvelteKit (https://github.com/cloudflare/workers-sdk/issues/16114).
+// This is the single source of deployment settings: production deploys run
+// `cf deploy`, preview builds run `cf previews deploy` (Workers Builds).
 export default defineConfig((ctx) => ({
   accountId: '0bf87e76fffe7554f4cbc045738e5dd5',
   worker: {

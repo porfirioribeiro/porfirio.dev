@@ -1,7 +1,7 @@
 import { profile } from './data/profile.js';
 import type { BlogPostFull } from './types/blog.js';
 
-/** Canonical public origin. Keep in sync with `wrangler.jsonc` and `static/robots.txt`. */
+/** Canonical public origin. Keep in sync with `cloudflare.config.ts` and `static/robots.txt`. */
 export const SITE_URL = 'https://porfirio.dev';
 export const SITE_NAME = 'porfirio.dev';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/social-card.png`;
