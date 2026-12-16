@@ -43,8 +43,7 @@
     "tslib": "^2.9.1",
     "tsrs": "7.1.0-rc.5",
     "vite": "catalog:",
-    "vite-plus": "catalog:",
-    "wrangler": "^4.175.0"
+    "vite-plus": "catalog:"
   },
   "engines": {
     "node": ">=24.21.0",
