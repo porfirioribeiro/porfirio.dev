@@ -29,7 +29,7 @@
 </p>
 
 {#each projects as project, i (project.name)}
-  <div class="project" class:last={i === projects.length - 1}>
+  <div class={['project', { last: i === projects.length - 1 }]}>
     <div class="heading">
       <h2>{project.name}</h2>
       <div class="links">

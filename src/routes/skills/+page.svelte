@@ -35,12 +35,12 @@
 <h1>Skills</h1>
 
 <div class="filters" role="group" aria-label="Filter skills by category">
-  <button class:active={activeCategory === null} aria-pressed={activeCategory === null} onclick={() => setCategory(null)}>
+  <button class={{ active: activeCategory === null }} aria-pressed={activeCategory === null} onclick={() => setCategory(null)}>
     All
   </button>
   {#each categoryNames as name (name)}
     <button
-      class:active={activeCategory === name}
+      class={{ active: activeCategory === name }}
       aria-pressed={activeCategory === name}
       onclick={() => setCategory(name)}
     >
