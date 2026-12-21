@@ -66,7 +66,7 @@
     </a>
   </div>
 
-  <div class="menu-wrapper" class:open={menuOpen} bind:this={menuWrapper}>
+  <div class={['menu-wrapper', { open: menuOpen }]} bind:this={menuWrapper}>
     <button
       type="button"
       bind:this={menuButton}
@@ -90,35 +90,35 @@
     </button>
     <nav id="site-nav" aria-label="Main" bind:this={navEl}>
       <ul>
-        <li class:active={isActive("/")}>
+        <li class={{ active: isActive("/") }}>
           <a
             href="/"
             aria-current={isActive("/") ? "page" : undefined}
             onclick={closeMenu}>Home</a
           >
         </li>
-        <li class:active={isActive("/projects")}>
+        <li class={{ active: isActive("/projects") }}>
           <a
             href="/projects"
             aria-current={isActive("/projects") ? "page" : undefined}
             onclick={closeMenu}>Projects</a
           >
         </li>
-        <li class:active={isActive("/skills")}>
+        <li class={{ active: isActive("/skills") }}>
           <a
             href="/skills"
             aria-current={isActive("/skills") ? "page" : undefined}
             onclick={closeMenu}>Skills</a
           >
         </li>
-        <li class:active={isActive("/resources")}>
+        <li class={{ active: isActive("/resources") }}>
           <a
             href="/resources"
             aria-current={isActive("/resources") ? "page" : undefined}
             onclick={closeMenu}>Resources</a
           >
         </li>
-        <li class:active={isActive("/blog")}>
+        <li class={{ active: isActive("/blog") }}>
           <a
             href="/blog"
             aria-current={isActive("/blog") ? "page" : undefined}
