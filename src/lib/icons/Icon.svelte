@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { icons } from "./icons";
+  import { icons } from './icons';
   type IconName = keyof typeof icons;
   interface Props {
     icon: IconName;
@@ -24,5 +24,5 @@
   {#if label}
     <title>{label}</title>
   {/if}
-  <path d={icons[icon]} /></svg
->
+  <path d={icons[icon]} />
+</svg>

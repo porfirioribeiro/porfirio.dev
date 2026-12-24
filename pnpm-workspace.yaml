@@ -13,17 +13,20 @@ minimumReleaseAge: 0
 # svelte-check picks up tsrs (TypeScript 7) as the only toolchain.
 autoInstallPeers: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
-  vite-plus: 1.11.1
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
 overrides:
   vite@*: 'catalog:'
 peerDependencyRules:
   allowAny:
     - vite
+    - sass
   ignoreMissing:
     - typescript
+    - vitest
   allowedVersions:
     vite: '*'
+    sass: '*'
 minimumReleaseAgeExclude:
   - vite-plus
   - '@voidzero-dev/*'

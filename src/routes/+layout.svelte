@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Header from "#lib/Header/index.svelte";
-  import "../app.scss";
+  import Header from '#lib/Header/index.svelte';
+  import '../app.scss';
   interface Props {
     children?: import('svelte').Snippet;
   }
@@ -19,9 +19,8 @@
 <footer>
   <p>
     <a href="/about">About this website</a> — over-engineered with
-    <a href="https://kit.svelte.dev" target="_blank" rel="noopener noreferrer"
-      >SvelteKit</a
-    > by Porfírio Ribeiro
+    <a href="https://kit.svelte.dev" target="_blank" rel="noopener noreferrer">SvelteKit</a> by
+    Porfírio Ribeiro
   </p>
 </footer>
 

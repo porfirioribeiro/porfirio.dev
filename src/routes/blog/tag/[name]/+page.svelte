@@ -2,12 +2,7 @@
   import ArticleList from '#lib/components/ArticleList.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import { getBlogPostsByTag } from '#lib/blog.remote.js';
-  import {
-    breadcrumbSchema,
-    collectionPageSchema,
-    personSchema,
-    websiteSchema,
-  } from '#lib/seo.js';
+  import { breadcrumbSchema, collectionPageSchema, personSchema, websiteSchema } from '#lib/seo.js';
 
   let { params } = $props();
 

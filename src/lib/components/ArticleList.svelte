@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Icon from "#lib/icons/Icon.svelte";
-  import type { BlogPostItem } from "#lib/types/blog.js";
-  import TagChips from "./TagChips.svelte";
+  import Icon from '#lib/icons/Icon.svelte';
+  import type { BlogPostItem } from '#lib/types/blog.js';
+  import TagChips from './TagChips.svelte';
 
   interface Props {
     posts: BlogPostItem[];
@@ -41,7 +41,7 @@
     align-items: center;
     gap: 2px 8px;
     flex-wrap: wrap;
-    grid-template-areas: "title meta" "description time" "chips chips";
+    grid-template-areas: 'title meta' 'description time' 'chips chips';
     // grid-template-columns: auto min-content;
     margin-bottom: 1em;
     .post-title {

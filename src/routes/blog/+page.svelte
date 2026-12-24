@@ -54,9 +54,8 @@
 <h1>Blog</h1>
 
 <p>
-  I write about software development and the things I learn along the way.
-  Browse <a href="/blog/tag">posts by tag</a> or subscribe to the
-  <a href="/blog/rss.xml">RSS feed</a>.
+  I write about software development and the things I learn along the way. Browse
+  <a href="/blog/tag">posts by tag</a> or subscribe to the <a href="/blog/rss.xml">RSS feed</a>.
 </p>
 
 <BlogSearch bind:query onQuery={(q) => (query = q)} />

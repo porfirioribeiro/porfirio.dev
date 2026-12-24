@@ -27,8 +27,8 @@
 
 <p>
   Over the last few years of self-taught learning I've read, listened to, and watched so many
-  interesting things that helped me grow in my career as a developer. Here I highlight
-  some of them — books, podcasts, and courses.
+  interesting things that helped me grow in my career as a developer. Here I highlight some of them
+  — books, podcasts, and courses.
 </p>
 
 <h2 class="section-title">Books</h2>
@@ -45,9 +45,7 @@
 
 <h2 class="section-title">Courses</h2>
 
-<p>
-  Courses I took fully or partially to deepen my knowledge on specific topics.
-</p>
+<p>Courses I took fully or partially to deepen my knowledge on specific topics.</p>
 
 <Resources resources={courses} />
 

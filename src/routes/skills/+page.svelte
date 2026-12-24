@@ -20,7 +20,10 @@
     activeCategory = name;
   }
 
-  useWebMCP(() => [listSkillsTool(skillCategories), filterSkillsTool(skillCategories, setCategory)]);
+  useWebMCP(() => [
+    listSkillsTool(skillCategories),
+    filterSkillsTool(skillCategories, setCategory),
+  ]);
 </script>
 
 <Seo
@@ -35,7 +38,11 @@
 <h1>Skills</h1>
 
 <div class="filters" role="group" aria-label="Filter skills by category">
-  <button class:active={activeCategory === null} aria-pressed={activeCategory === null} onclick={() => setCategory(null)}>
+  <button
+    class:active={activeCategory === null}
+    aria-pressed={activeCategory === null}
+    onclick={() => setCategory(null)}
+  >
     All
   </button>
   {#each categoryNames as name (name)}
