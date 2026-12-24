@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { formatDistanceToNow } from "date-fns";
-  import BlogMeta from "#lib/components/BlogMeta.svelte";
-  import TagChips from "#lib/components/TagChips.svelte";
-  import Markdown from "#lib/components/Markdown.svelte";
-  import Reactions from "#lib/components/Reactions.svelte";
-  import { getBlogPost } from "#lib/blog.remote.js";
-  import { useWebMCP } from "#lib/webmcp/index.js";
-  import { getCurrentArticleTool } from "#lib/webmcp/blog-tools.js";
+  import { formatDistanceToNow } from 'date-fns';
+  import BlogMeta from '#lib/components/BlogMeta.svelte';
+  import TagChips from '#lib/components/TagChips.svelte';
+  import Markdown from '#lib/components/Markdown.svelte';
+  import Reactions from '#lib/components/Reactions.svelte';
+  import { getBlogPost } from '#lib/blog.remote.js';
+  import { useWebMCP } from '#lib/webmcp/index.js';
+  import { getCurrentArticleTool } from '#lib/webmcp/blog-tools.js';
 
   let { params } = $props();
 
@@ -23,11 +23,7 @@
     <link rel="stylesheet" href="/github-dark.css" />
   {/if}
   {#if data.post.blocks.twitter}
-    <script
-      async
-      src="https://platform.twitter.com/widgets.js"
-      charset="utf-8"
-    ></script>
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   {/if}
 </svelte:head>
 
@@ -75,13 +71,7 @@
     <p>No comments yet.</p>
   {/each}
 
-  <a
-    href={data.post.ghUrl + "#issuecomment-new"}
-    target="_blank"
-    rel="noreferrer"
-  >
-    Add a comment
-  </a>
+  <a href={data.post.ghUrl + '#issuecomment-new'} target="_blank" rel="noreferrer">Add a comment</a>
 </section>
 
 <style lang="scss">

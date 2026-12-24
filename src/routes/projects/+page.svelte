@@ -24,8 +24,8 @@
 <h1>Projects</h1>
 
 <p>
-  A collection of small open-source projects I've built as learning tools or to
-  use in my day-to-day work.
+  A collection of small open-source projects I've built as learning tools or to use in my day-to-day
+  work.
 </p>
 
 {#each projects as project, i (project.name)}

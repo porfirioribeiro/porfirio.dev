@@ -1,7 +1,13 @@
 <script lang="ts">
-  import type { BlogPostFull } from "#lib/types/blog.js";
-  import { blogPostingSchema, blogSchema, breadcrumbSchema, personSchema, websiteSchema } from "#lib/seo.js";
-  import Seo from "./Seo.svelte";
+  import type { BlogPostFull } from '#lib/types/blog.js';
+  import {
+    blogPostingSchema,
+    blogSchema,
+    breadcrumbSchema,
+    personSchema,
+    websiteSchema,
+  } from '#lib/seo.js';
+  import Seo from './Seo.svelte';
 
   interface Props {
     post: BlogPostFull;

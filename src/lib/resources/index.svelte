@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { ResourceShape } from "./types";
+  import type { ResourceShape } from './types';
 
   interface Props {
     resources: ResourceShape[];

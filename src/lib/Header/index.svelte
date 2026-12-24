@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { page } from "$app/state";
-  import Icon from "../icons/Icon.svelte";
+  import { page } from '$app/state';
+  import Icon from '../icons/Icon.svelte';
 
   let menuOpen = $state(false);
   let menuWrapper: HTMLDivElement | undefined;
@@ -8,9 +8,7 @@
   let navEl: HTMLElement | undefined;
 
   function isActive(path: string) {
-    return path === "/"
-      ? page.url.pathname === "/"
-      : page.url.pathname.startsWith(path);
+    return path === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(path);
   }
 
   function closeMenu() {
@@ -19,19 +17,19 @@
 
   function menuFocusables() {
     if (!menuButton || !navEl) return [];
-    return [menuButton, ...navEl.querySelectorAll<HTMLAnchorElement>("a[href]")];
+    return [menuButton, ...navEl.querySelectorAll<HTMLAnchorElement>('a[href]')];
   }
 
   function handleKeydown(event: KeyboardEvent) {
     if (!menuOpen) return;
 
-    if (event.key === "Escape") {
+    if (event.key === 'Escape') {
       closeMenu();
       menuButton?.focus();
       return;
     }
 
-    if (event.key !== "Tab") return;
+    if (event.key !== 'Tab') return;
 
     const items = menuFocusables();
     const first = items[0];
@@ -56,13 +54,7 @@
 <header>
   <div class="corner left">
     <a href="/" aria-label="porfirio.dev — home">
-      <img
-        src="/android-chrome-192x192.png"
-        alt=""
-        width="32"
-        height="32"
-        decoding="async"
-      />
+      <img src="/android-chrome-192x192.png" alt="" width="32" height="32" decoding="async" />
     </a>
   </div>
 
@@ -70,7 +62,7 @@
     <button
       type="button"
       bind:this={menuButton}
-      aria-label={menuOpen ? "Close menu" : "Open menu"}
+      aria-label={menuOpen ? 'Close menu' : 'Open menu'}
       aria-expanded={menuOpen}
       aria-controls="site-nav"
       onclick={() => (menuOpen = !menuOpen)}
@@ -90,40 +82,40 @@
     </button>
     <nav id="site-nav" aria-label="Main" bind:this={navEl}>
       <ul>
-        <li class:active={isActive("/")}>
-          <a
-            href="/"
-            aria-current={isActive("/") ? "page" : undefined}
-            onclick={closeMenu}>Home</a
-          >
+        <li class:active={isActive('/')}>
+          <a href="/" aria-current={isActive('/') ? 'page' : undefined} onclick={closeMenu}>Home</a>
         </li>
-        <li class:active={isActive("/projects")}>
+        <li class:active={isActive('/projects')}>
           <a
             href="/projects"
-            aria-current={isActive("/projects") ? "page" : undefined}
-            onclick={closeMenu}>Projects</a
+            aria-current={isActive('/projects') ? 'page' : undefined}
+            onclick={closeMenu}
           >
+            Projects
+          </a>
         </li>
-        <li class:active={isActive("/skills")}>
+        <li class:active={isActive('/skills')}>
           <a
             href="/skills"
-            aria-current={isActive("/skills") ? "page" : undefined}
-            onclick={closeMenu}>Skills</a
+            aria-current={isActive('/skills') ? 'page' : undefined}
+            onclick={closeMenu}
           >
+            Skills
+          </a>
         </li>
-        <li class:active={isActive("/resources")}>
+        <li class:active={isActive('/resources')}>
           <a
             href="/resources"
-            aria-current={isActive("/resources") ? "page" : undefined}
-            onclick={closeMenu}>Resources</a
+            aria-current={isActive('/resources') ? 'page' : undefined}
+            onclick={closeMenu}
           >
+            Resources
+          </a>
         </li>
-        <li class:active={isActive("/blog")}>
-          <a
-            href="/blog"
-            aria-current={isActive("/blog") ? "page" : undefined}
-            onclick={closeMenu}>Blog</a
-          >
+        <li class:active={isActive('/blog')}>
+          <a href="/blog" aria-current={isActive('/blog') ? 'page' : undefined} onclick={closeMenu}>
+            Blog
+          </a>
         </li>
       </ul>
     </nav>
@@ -238,7 +230,9 @@
     cursor: pointer;
 
     rect {
-      transition: transform 0.2s, fill 0.2s;
+      transition:
+        transform 0.2s,
+        fill 0.2s;
       transform-origin: center;
     }
   }
@@ -308,7 +302,7 @@
     }
     li.active::before {
       --size: 6px;
-      content: "";
+      content: '';
       width: 0;
       height: 0;
       position: absolute;

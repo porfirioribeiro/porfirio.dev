@@ -1,12 +1,7 @@
 <script lang="ts">
   import Seo from '#lib/components/Seo.svelte';
   import { getBlogPosts } from '#lib/blog.remote.js';
-  import {
-    breadcrumbSchema,
-    collectionPageSchema,
-    personSchema,
-    websiteSchema,
-  } from '#lib/seo.js';
+  import { breadcrumbSchema, collectionPageSchema, personSchema, websiteSchema } from '#lib/seo.js';
   import type { BlogTag } from '#lib/types/blog.js';
 
   const description = 'Browse every topic covered in the porfirio.dev blog by Porfírio Ribeiro.';

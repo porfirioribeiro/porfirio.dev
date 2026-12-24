@@ -1,12 +1,6 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import {
-    absoluteUrl,
-    DEFAULT_OG_IMAGE,
-    SITE_NAME,
-    SITE_URL,
-    serialiseJsonLd,
-  } from '#lib/seo.js';
+  import { absoluteUrl, DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL, serialiseJsonLd } from '#lib/seo.js';
 
   interface Props {
     title: string;
